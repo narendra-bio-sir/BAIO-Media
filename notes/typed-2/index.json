@@ -1,0 +1,130 @@
+{
+ "pu1-ch1": {
+  "file": "pu1-ch01-the-living-world.pdf",
+  "pages": 8
+ },
+ "pu1-ch2": {
+  "file": "pu1-ch02-biological-classification.pdf",
+  "pages": 12
+ },
+ "pu1-ch3": {
+  "file": "pu1-ch03-plant-kingdom.pdf",
+  "pages": 10
+ },
+ "pu1-ch4": {
+  "file": "pu1-ch04-animal-kingdom.pdf",
+  "pages": 12
+ },
+ "pu1-ch5": {
+  "file": "pu1-ch05-morphology-of-flowering-plants.pdf",
+  "pages": 11
+ },
+ "pu1-ch6": {
+  "file": "pu1-ch06-anatomy-of-flowering-plants.pdf",
+  "pages": 8
+ },
+ "pu1-ch7": {
+  "file": "pu1-ch07-structural-organisation-in-animals.pdf",
+  "pages": 9
+ },
+ "pu1-ch8": {
+  "file": "pu1-ch08-cell-the-unit-of-life.pdf",
+  "pages": 13
+ },
+ "pu1-ch9": {
+  "file": "pu1-ch09-biomolecules.pdf",
+  "pages": 11
+ },
+ "pu1-ch10": {
+  "file": "pu1-ch10-cell-cycle-and-cell-division.pdf",
+  "pages": 9
+ },
+ "pu1-ch11": {
+  "file": "pu1-ch11-photosynthesis-in-higher-plants.pdf",
+  "pages": 11
+ },
+ "pu1-ch12": {
+  "file": "pu1-ch12-respiration-in-plants.pdf",
+  "pages": 10
+ },
+ "pu1-ch13": {
+  "file": "pu1-ch13-plant-growth-and-development.pdf",
+  "pages": 10
+ },
+ "pu1-ch14": {
+  "file": "pu1-ch14-breathing-and-exchange-of-gases.pdf",
+  "pages": 9
+ },
+ "pu1-ch15": {
+  "file": "pu1-ch15-body-fluids-and-circulation.pdf",
+  "pages": 10
+ },
+ "pu1-ch16": {
+  "file": "pu1-ch16-excretory-products-and-their-elimination.pdf",
+  "pages": 9
+ },
+ "pu1-ch17": {
+  "file": "pu1-ch17-locomotion-and-movement.pdf",
+  "pages": 10
+ },
+ "pu1-ch18": {
+  "file": "pu1-ch18-neural-control-and-coordination.pdf",
+  "pages": 8
+ },
+ "pu1-ch19": {
+  "file": "pu1-ch19-chemical-coordination-and-integration.pdf",
+  "pages": 10
+ },
+ "pu2-ch1": {
+  "file": "pu2-ch01-sexual-reproduction-in-flowering-plants.pdf",
+  "pages": 13
+ },
+ "pu2-ch2": {
+  "file": "pu2-ch02-human-reproduction.pdf",
+  "pages": 11
+ },
+ "pu2-ch3": {
+  "file": "pu2-ch03-reproductive-health.pdf",
+  "pages": 9
+ },
+ "pu2-ch4": {
+  "file": "pu2-ch04-principles-of-inheritance-and-variation.pdf",
+  "pages": 12
+ },
+ "pu2-ch5": {
+  "file": "pu2-ch05-molecular-basis-of-inheritance.pdf",
+  "pages": 15
+ },
+ "pu2-ch6": {
+  "file": "pu2-ch06-evolution.pdf",
+  "pages": 10
+ },
+ "pu2-ch7": {
+  "file": "pu2-ch07-human-health-and-disease.pdf",
+  "pages": 14
+ },
+ "pu2-ch8": {
+  "file": "pu2-ch08-microbes-in-human-welfare.pdf",
+  "pages": 8
+ },
+ "pu2-ch9": {
+  "file": "pu2-ch09-biotechnology-principles-and-processes.pdf",
+  "pages": 11
+ },
+ "pu2-ch10": {
+  "file": "pu2-ch10-biotechnology-and-its-applications.pdf",
+  "pages": 9
+ },
+ "pu2-ch11": {
+  "file": "pu2-ch11-organisms-and-populations.pdf",
+  "pages": 10
+ },
+ "pu2-ch12": {
+  "file": "pu2-ch12-ecosystem.pdf",
+  "pages": 9
+ },
+ "pu2-ch13": {
+  "file": "pu2-ch13-biodiversity-and-conservation.pdf",
+  "pages": 11
+ }
+}
